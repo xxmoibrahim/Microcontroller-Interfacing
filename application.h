@@ -14,25 +14,20 @@
 
 /* Section: Includes */ 
 
-#include "ECU_Layer/LED/ecu_led.h"
-#include "ECU_Layer/BUTTON/ecu_button.h"
-#include "ECU_Layer/RELAY/ecu_relay.h"
-#include "ECU_Layer/DC_MOTOR/ecu_dc_motor.h"
-#include "ECU_Layer/7_SEGMENT/ecu_seven_segment.h"
+#include "ECU_Layer/ecu_layer_init.h"
 
 /* Section : Macro Declarations */ 
 
 /* Section : Macro Functions Declarations */ 
 
 /* Section : Data Type Declarations */ 
-
+extern keypad_t keypad_1;
 /* Section : Function Prototype */ 
 void application_initialize (void);
 /* */  /* */
 
 /* ============================================================================================ */
 
-#define _XTAL_FREQ 8000000
 
 #endif	/* APPLICATION_H */
 

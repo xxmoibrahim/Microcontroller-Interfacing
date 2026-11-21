@@ -15,7 +15,7 @@
 
 
 /* Section : Macro Declarations */ 
-
+#define _XTAL_FREQ 8000000
 /* Section : Macro Functions Declarations */ 
 
 /* Section : Data Type Declarations */ 
