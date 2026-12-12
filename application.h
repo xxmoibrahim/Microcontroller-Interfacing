@@ -21,7 +21,8 @@
 /* Section : Macro Functions Declarations */ 
 
 /* Section : Data Type Declarations */ 
-extern keypad_t keypad_1;
+extern chr_lcd_8bit_t lcd_2;
+extern chr_lcd_4bit_t lcd_1;
 /* Section : Function Prototype */ 
 void application_initialize (void);
 /* */  /* */

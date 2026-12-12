@@ -10,14 +10,24 @@
 
 Std_ReturnType ret = E_NOT_OK;
 
-uint8 number = 0 ;
+const uint8 customChar[] = {
+  0x0E,
+  0x0A,
+  0x11,
+  0x11,
+  0x11,
+  0x11,
+  0x1F,
+  0x00
+};
 
-uint8 value = 0 ;
 int main()
 {
     application_initialize();
+    
     while (1){
-        ret = keypad_get_value(&keypad_1, &value);
+        ret = lcd_8bit_send_custom_char(&lcd_2,1, 20, customChar, 0);
+        ret = lcd_4bit_send_custom_char(&lcd_1,1, 20, customChar, 0);
     }
     return (EXIT_SUCCESS);
 }

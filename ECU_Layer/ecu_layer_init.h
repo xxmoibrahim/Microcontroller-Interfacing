@@ -17,7 +17,7 @@
 #include "DC_MOTOR/ecu_dc_motor.h"
 #include "7_SEGMENT/ecu_seven_segment.h"
 #include "KEYPAD/ecu_keypad.h"
-
+#include "CHR_LCD/ecu_chr_lcd.h"
 /* Section : Macro Declarations */ 
 
 /* Section : Macro Functions Declarations */ 
